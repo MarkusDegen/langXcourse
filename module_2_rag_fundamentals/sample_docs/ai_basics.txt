@@ -1,0 +1,30 @@
+Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction.
+
+Machine Learning
+Machine Learning is a subset of AI that focuses on the development of algorithms that can learn from and make predictions or decisions based on data. There are three main types:
+- Supervised Learning: Learning from labeled data
+- Unsupervised Learning: Finding patterns in unlabeled data
+- Reinforcement Learning: Learning through trial and error with rewards
+
+Deep Learning
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers. It has been particularly successful in:
+- Image recognition
+- Natural language processing
+- Speech recognition
+- Game playing (like AlphaGo)
+
+Neural Networks
+Neural networks are computing systems inspired by biological neural networks. They consist of interconnected nodes (neurons) organized in layers:
+- Input Layer: Receives the data
+- Hidden Layers: Process the information
+- Output Layer: Produces the result
+
+Applications of AI
+AI is used in various domains:
+- Healthcare: Diagnosis, drug discovery
+- Finance: Fraud detection, trading
+- Transportation: Autonomous vehicles
+- Entertainment: Recommendation systems
+- Manufacturing: Quality control, robotics

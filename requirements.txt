@@ -1,0 +1,32 @@
+# Core LLM Frameworks
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-core==0.1.10
+llamaindex==0.9.0
+llama-index==0.9.0
+langgraph==0.0.20
+
+# Local LLM Support
+ollama==0.1.6
+
+# Vector Databases
+chromadb==0.4.22
+superlinked==9.7.0
+
+# Embeddings
+sentence-transformers==2.3.1
+
+# Document Processing
+pypdf==4.0.0
+python-docx==1.1.0
+beautifulsoup4==4.12.3
+
+# Utilities
+python-dotenv==1.0.0
+tiktoken==0.5.2
+pydantic==2.5.0
+requests==2.31.0
+
+# Optional but useful
+colorama==0.4.6  # Cross-platform colored terminal output
+rich==13.7.0  # Beautiful terminal formatting

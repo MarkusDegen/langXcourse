@@ -1,0 +1,44 @@
+Python Programming Guide
+
+Python is a high-level, interpreted programming language known for its simplicity and readability. Created by Guido van Rossum and first released in 1991, Python emphasizes code readability with its notable use of significant indentation.
+
+Key Features of Python:
+- Easy to learn and read
+- Dynamically typed
+- Extensive standard library
+- Cross-platform compatibility
+- Large community and ecosystem
+
+Data Types in Python:
+1. Integers: Whole numbers (e.g., 42)
+2. Floats: Decimal numbers (e.g., 3.14)
+3. Strings: Text data (e.g., "Hello")
+4. Lists: Ordered, mutable collections
+5. Tuples: Ordered, immutable collections
+6. Dictionaries: Key-value pairs
+7. Sets: Unordered collections of unique items
+
+Control Flow:
+Python uses indentation to define code blocks. Common control structures include:
+- if/elif/else for conditional execution
+- for loops for iteration
+- while loops for repeated execution
+- try/except for error handling
+
+Functions:
+Functions in Python are defined using the 'def' keyword. They can accept parameters and return values. Python also supports lambda functions for short, anonymous functions.
+
+Object-Oriented Programming:
+Python supports OOP concepts including:
+- Classes and Objects
+- Inheritance
+- Encapsulation
+- Polymorphism
+
+Popular Python Libraries:
+- NumPy: Numerical computing
+- Pandas: Data manipulation
+- Matplotlib: Data visualization
+- Django/Flask: Web frameworks
+- TensorFlow/PyTorch: Machine learning
+- Requests: HTTP library
